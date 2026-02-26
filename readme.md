@@ -8,7 +8,7 @@ The project covers EDA, preprocessing, modeling, hyperparameter tuning, and depl
 - Assist job seekers in salary negotiation.
 
 ## Project Structure
-project/ 
+project/   
 │ 
 ├── data/ 
 │ ├── raw/ 
