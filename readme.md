@@ -9,33 +9,33 @@ The project covers EDA, preprocessing, modeling, hyperparameter tuning, and depl
 
 ## Project Structure
 project/   
-│ 
-├── data/ 
-│ ├── raw/ 
-│ 
-├── notebooks/ 
-│   ├── eda.ipynb
-│   ├── model training.ipynb
-│   ├── model testing.ipynb
-│
-├── src/
-│ ├── data/ 
-│   ├── load.py
-│   ├── split.py
-│
-│ ├── models/ 
-│   ├── models_registry.py
-│   ├── parameters.py
-│   ├── pipeline.py
-│   ├── train.py
-│   ├── tuning.py 
-│   ├── test.py
-│
-├── models/ 
-├── predict.py 
-├── main.py 
-└── README.md
-
+│   
+├── data/   
+│ ├── raw/   
+│   
+├── notebooks/   
+│   ├── eda.ipynb  
+│   ├── model training.ipynb  
+│   ├── model testing.ipynb  
+│  
+├── src/  
+│ ├── data/   
+│   ├── load.py  
+│   ├── split.py  
+│  
+│ ├── models/   
+│   ├── models_registry.py   
+│   ├── parameters.py  
+│   ├── pipeline.py  
+│   ├── train.py  
+│   ├── tuning.py   
+│   ├── test.py  
+│  
+├── models/   
+├── predict.py   
+├── main.py   
+└── README.md  
+ 
 ## Dataset
 This is a kaggle dataset containg 30k entries and 20 features.
 
